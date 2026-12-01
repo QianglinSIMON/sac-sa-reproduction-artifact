@@ -191,8 +191,13 @@ These checks do not train models or evaluate policies.
 ## Data and Licensing
 
 See [data availability](DATA_AVAILABILITY.md) for public and confidential input
-scope, and [third-party notices](THIRD_PARTY_NOTICE.md) for simulator attribution,
-method references, and repository license status.
+scope. Licensing is component-specific: the root MIT License applies only to
+Qianglin Wen's original contributions; MOPO-derived code retains its upstream
+MIT terms; PiNet- and HardNet-derived code retain Apache-2.0 terms; and CQL- and
+MDPOD-derived components are included only under separate permissions. These
+permissions do not automatically grant downstream users general rights to
+reuse or redistribute those components. Consult [THIRD_PARTY_NOTICE.md](THIRD_PARTY_NOTICE.md)
+and [LICENSES/README.md](LICENSES/README.md) before reusing any component.
 
 
 ## Software authorship, citation, and licensing
