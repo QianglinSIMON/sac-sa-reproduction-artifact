@@ -1,0 +1,25 @@
+{
+  "title": "SAC-SA: Reproduction Code and Experiment Configurations for Dynamic Subsidy Allocation",
+  "upload_type": "software",
+  "description": "This software accompanies the KDD 2027 paper \"Dynamic Subsidy Allocation with Budget-Feasible Stochastic Policies and Reliable Reinforcement Learning\".\n\nThe repository provides the implementation of SAC-SA, experiment configurations, and reinforcement learning baseline implementations for dynamic subsidy allocation under a shared budget constraint.\n\nThe artifact includes fully synthetic benchmarks, public-grid-calibrated benchmarks, and code and configurations for the real-data-calibrated A/A experiments. The underlying confidential marketplace records and derived calibration files are excluded due to data access restrictions.\n\nThe package also includes reproducibility checks, recorded seed-level results, experiment configurations, and documentation of implementation provenance and third-party components. Please refer to README.md, DATA_AVAILABILITY.md, and THIRD_PARTY_NOTICE.md for detailed information.",
+  "creators": [
+    {
+      "name": "Wen, Qianglin",
+      "affiliation": "Yunnan University",
+      "orcid": "0009-0006-1377-4402"
+    }
+  ],
+  "version": "1.0.0",
+  "access_right": "open",
+  "keywords": [
+    "Reinforcement Learning",
+    "Dynamic Subsidy Allocation",
+    "Ride-Hailing",
+    "Budget Constraints",
+    "Soft Actor-Critic",
+    "Beta-Dirichlet Policy",
+    "Model-Based Reinforcement Learning",
+    "Reproducible Research"
+  ],
+  "language": "eng"
+}
