@@ -193,3 +193,19 @@ These checks do not train models or evaluate policies.
 See [data availability](DATA_AVAILABILITY.md) for public and confidential input
 scope, and [third-party notices](THIRD_PARTY_NOTICE.md) for simulator attribution,
 method references, and repository license status.
+
+
+## Software authorship, citation, and licensing
+
+The software authorship metadata for this archived release identifies
+Qianglin Wen as the software author. The paper has a separate, broader
+author list; software authorship is not intended to reproduce that list.
+
+See [CITATION.cff](CITATION.cff) for citation metadata and
+[.zenodo.json](.zenodo.json) for Zenodo metadata.
+
+The root [LICENSE](LICENSE) applies only to original contributions by
+Qianglin Wen. Third-party-derived components are excluded and remain subject
+to their upstream licenses or separate permissions. See
+[THIRD_PARTY_NOTICE.md](THIRD_PARTY_NOTICE.md) and the [LICENSES/](LICENSES/)
+directory before reusing or redistributing any component.
