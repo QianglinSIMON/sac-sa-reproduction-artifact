@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "SAC-SA: Reproduction Code and Experiment Configurations for Dynamic Subsidy Allocation"
+type: software
+version: "1.0.0"
+
+authors:
+  - family-names: Wen
+    given-names: Qianglin
+    affiliation: Yunnan University
+    orcid: "https://orcid.org/0009-0006-1377-4402"
+
+repository-code: "https://github.com/QianglinSIMON/sac-sa-reproduction-artifact"
+
+abstract: >
+  Reproduction code and experiment configurations for SAC-SA,
+  a reinforcement learning framework for dynamic subsidy allocation
+  under a shared budget constraint. The repository includes
+  synthetic and public-grid-calibrated benchmarks, reinforcement
+  learning baselines, experiment protocols, and reproducibility
+  checks. Confidential A/A marketplace records and derived
+  calibration files are excluded due to data access restrictions.
+
+keywords:
+  - Reinforcement Learning
+  - Dynamic Subsidy Allocation
+  - Ride-Hailing
+  - Budget Constraints
+  - Soft Actor-Critic
+  - Reproducible Research
